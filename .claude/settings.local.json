@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Context7__resolve-library-id",
+      "mcp__claude_ai_Context7__query-docs",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\styles\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\lib\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\test\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\button\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\badge\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\card\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\typography\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\navigation\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\hero\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\section-divider\")",
+      "Bash(New-Item -ItemType Directory -Force -Path \"d:\\\\Desktop\\\\des\\\\packages\\\\ui\\\\src\\\\components\\\\progress-bar\")",
+      "Bash(Write-Host \"Directories created\")"
+    ]
+  }
+}

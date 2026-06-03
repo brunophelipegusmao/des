@@ -1,0 +1,80 @@
+# ─── Dependencies ───────────────────────────────────────────
+node_modules/
+.pnpm-store/
+
+# ─── Build outputs ──────────────────────────────────────────
+dist/
+dist-demo/
+build/
+.next/
+out/
+.nuxt/
+
+# ─── TypeScript ─────────────────────────────────────────────
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# ─── Vite ───────────────────────────────────────────────────
+.vite/
+vite.config.*.timestamp-*
+
+# ─── Environment files ──────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.*.local
+
+# ─── Logs ───────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── Test & coverage ────────────────────────────────────────
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# ─── OS ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Editor ─────────────────────────────────────────────────
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ─── pnpm ───────────────────────────────────────────────────
+# lockfile committed — do not ignore pnpm-lock.yaml
+
+# ─── NestJS ─────────────────────────────────────────────────
+apps/api/dist/
+
+# ─── Database / Drizzle ─────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ─── Stripe / Secrets ───────────────────────────────────────
+*.pem
+*.key
+*.cert
+
+# ─── Turborepo ──────────────────────────────────────────────
+.turbo/
+
+# ─── Misc ───────────────────────────────────────────────────
+.cache/
+tmp/
+temp/
